@@ -117,15 +117,15 @@ Our mission is to help businesses, educational institutions, publishers, and org
           </div>
 
           <div className="space-y-8">
-            <div className="bg-white text-black rounded-3xl p-8 shadow-xl flex flex-col md:flex-row items-center gap-8">
+            <div className="bg-white text-black rounded-3xl p-6 md:p-8 shadow-xl flex flex-col md:flex-row items-center gap-4 md:gap-8">
               <img
                 src="/Founder.png"
                 alt="Founder"
-                className="w-64 h-64 md:w-80 md:h-80 object-contain rounded-3xl bg-gray-100 p-3 shadow-xl shadow-[0_0_35px_rgba(234,179,8,0.4)]"
+                className="w-44 h-44 md:w-60 md:h-60 mx-auto md:mx-0 mb-4 md:mb-0 rounded-3xl object-cover shadow-xl hover:scale-105 transition"
               />
 
               <div>
-                <p className="text-yellow-400 font-semibold mb-2">
+                <p className="text-yellow-400 font-semibold mb-3 text-base md:text-lg tracking-wide">
                   Founder & CEO
                 </p>
 
